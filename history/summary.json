@@ -5,15 +5,15 @@
     "icon": "https://kemdict.com/favicon.ico",
     "slug": "kemdict",
     "status": "up",
-    "uptime": "80.28%",
+    "uptime": "80.29%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "54.39%",
+    "uptimeYear": "54.66%",
     "time": 475,
-    "timeDay": 112,
-    "timeWeek": 102,
-    "timeMonth": 115,
+    "timeDay": 159,
+    "timeWeek": 116,
+    "timeMonth": 119,
     "timeYear": 541,
     "dailyMinutesDown": {
       "2026-06-03": 41,
@@ -182,7 +182,6 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
       "2026-10-13": 164
     }
   },
@@ -192,16 +191,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/pojtl.kemdict.com.ico",
     "slug": "poj-tl-conversion-service",
     "status": "up",
-    "uptime": "79.73%",
+    "uptime": "79.75%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "54.42%",
+    "uptimeYear": "54.69%",
     "time": 718,
-    "timeDay": 230,
-    "timeWeek": 145,
+    "timeDay": 212,
+    "timeWeek": 151,
     "timeMonth": 146,
-    "timeYear": 836,
+    "timeYear": 765,
     "dailyMinutesDown": {
       "2026-06-03": 41,
       "2026-06-02": 1440,
@@ -368,8 +367,7 @@
       "2025-12-23": 1440,
       "2025-12-22": 1440,
       "2025-12-21": 1440,
-      "2025-12-20": 1440,
-      "2025-12-19": 1440
+      "2025-12-20": 1440
     }
   }
 ]
